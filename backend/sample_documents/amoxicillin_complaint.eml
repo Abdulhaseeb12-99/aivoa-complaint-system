@@ -1,0 +1,32 @@
+From: Apollo Pharmacy - QA Desk <qa.desk@apollopharmacy.example>
+To: complaints@aivoa-pharma.example
+Subject: Complaint - Discolored Capsules - Amoxicillin Capsules 500mg
+Date: Wed, 15 Jul 2026 10:22:00 +0530
+Content-Type: text/plain; charset="utf-8"
+
+Dear QA Team,
+
+We are writing to report a quality issue observed at our retail outlet in
+Bengaluru. On routine visual inspection prior to dispensing, our pharmacist
+noticed discoloration in a batch of Amoxicillin Capsules 500 mg supplied to
+us last month.
+
+Product Name: Amoxicillin Capsules
+Strength: 500 mg
+Batch Number: BMX24601
+Manufacturing Date: 02 March 2026
+Expiry Date: 01 March 2028
+Quantity Received: 200 capsules (2 boxes of 100)
+Quantity Affected: 46 capsules
+
+Description: Capsules from the affected strip show a yellowish-brown
+discoloration on the shell, compared to the usual white/cream appearance
+of this product. No unusual odor was noted. The remaining strips from the
+same shipment appear normal on visual inspection.
+
+We request root cause investigation and guidance on whether the affected
+units should be quarantined and replaced.
+
+Regards,
+QA Desk
+Apollo Pharmacy (Sample/Synthetic data for demo purposes only)
